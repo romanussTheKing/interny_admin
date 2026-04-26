@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:LA-{YYYY}-{MM}-{####}",
+ "creation": "2026-04-26 21:39:54.821409",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "title",
+  "link",
+  "published_date",
+  "matched_keywords",
+  "keyword_ref",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "N\u00e1zov predpisu",
+   "reqd": 1
+  },
+  {
+   "fieldname": "link",
+   "fieldtype": "Data",
+   "label": "Odkaz (URL)",
+   "options": "URL"
+  },
+  {
+   "fieldname": "published_date",
+   "fieldtype": "Date",
+   "label": "D\u00e1tum zverejnenia"
+  },
+  {
+   "fieldname": "matched_keywords",
+   "fieldtype": "Data",
+   "label": "Zhodn\u00e9 slov\u00e1"
+  },
+  {
+   "fieldname": "keyword_ref",
+   "fieldtype": "Link",
+   "label": "Zdrojov\u00e9 pravidlo",
+   "options": "Legislative Keyword"
+  },
+  {
+   "default": "Nov\u00e9",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Stav",
+   "options": "Nov\u00e9\nSpracovan\u00e9\nIgnorovan\u00e9"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-26 21:39:54.821409",
+ "modified_by": "Administrator",
+ "module": "Interny Admin",
+ "name": "Legislative Alert",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

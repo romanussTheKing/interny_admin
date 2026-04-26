@@ -143,13 +143,11 @@ app_license = "mit"
 # Scheduled Tasks
 # ---------------
 
-# scheduler_events = {
-# 	"all": [
-# 		"interny_admin.tasks.all"
-# 	],
-# 	"daily": [
-# 		"interny_admin.tasks.daily"
-# 	],
+scheduler_events = {
+ 	"daily": [
+ 		"interny_admin.legislative_monitor.run_legislative_monitor"
+ 	]
+}
 # 	"hourly": [
 # 		"interny_admin.tasks.hourly"
 # 	],
